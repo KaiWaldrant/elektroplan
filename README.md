@@ -17,6 +17,9 @@ npm run check    # type check
 npm run build && npm run preview   # production build with the strict CSP
 ```
 
+A Docker image (nginx, port 8080) is published to `ghcr.io/kaiwaldrant/elektroplan` on every push to `main`
+(`latest`, `sha-…`) and for version tags `vX.Y.Z`.
+
 ## Status
 
 - [x] M1: floors, import a PDF/image plan (scale 1:x or two-point calibration), draw walls, measure, undo/redo, autosave, save/open project files
