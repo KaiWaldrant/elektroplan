@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+# Local editor and agent settings stay out of the image.
+.claude
+.vscode
+# Own projects and plans never go into the image (they show the layout of a home).
+*.elektroplan.json
+plans
+*.pdf
